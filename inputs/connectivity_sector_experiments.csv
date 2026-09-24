@@ -1,0 +1,12 @@
+modality,experiment_id,description,experiment_url
+visual_ctx_L6,181258571,"Ntsr1-Cre_GN220 layer-6 injection, primary visual cortex (VISp)",https://connectivity.brain-map.org/projection/experiment/181258571
+visual_ctx_L6,156545918,"Ntsr1-Cre_GN220 layer-6 injection, primary visual cortex (VISp)",https://connectivity.brain-map.org/projection/experiment/156545918
+visual_ctx_L6,297629282,"Ntsr1-Cre_GN220 layer-6 injection, primary visual cortex (VISp)",https://connectivity.brain-map.org/projection/experiment/297629282
+visual_ctx_L6,159550125,"Ntsr1-Cre_GN220 layer-6 injection, primary visual cortex (VISp)",https://connectivity.brain-map.org/projection/experiment/159550125
+somato_ctx_L6,159321097,"Ntsr1-Cre_GN220 layer-6 injection, barrel-field somatosensory cortex (SSp-bfd)",https://connectivity.brain-map.org/projection/experiment/159321097
+somato_ctx_L6,297628576,"Ntsr1-Cre_GN220 layer-6 injection, barrel-field somatosensory cortex (SSp-bfd)",https://connectivity.brain-map.org/projection/experiment/297628576
+aud_ctx_L6,266963362,"Ntsr1-Cre_GN220 layer-6 injection, primary/dorsal auditory cortex (AUDp/AUDd)",https://connectivity.brain-map.org/projection/experiment/266963362
+motor_ctx_L6,159651060,"Ntsr1-Cre_GN220 layer-6 injection, primary motor cortex (MOp)",https://connectivity.brain-map.org/projection/experiment/159651060
+lgd_tc,642177206,injection confined to dLGN (thalamocortical collaterals),https://connectivity.brain-map.org/projection/experiment/642177206
+lgd_tc,293914766,injection confined to dLGN (thalamocortical collaterals),https://connectivity.brain-map.org/projection/experiment/293914766
+lgd_tc,642480973,injection confined to dLGN (thalamocortical collaterals),https://connectivity.brain-map.org/projection/experiment/642480973

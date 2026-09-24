@@ -1,0 +1,15 @@
+region,quantity,value,sd,units,n,method,source,doi,use_in_this_analysis
+dLGN,total neurons per hemisphere,21193,2264.0,neurons,10 hemispheres / 5 mice,"optical fractionator, Nissl; male C57BL/6, P60-85; CE < 0.1","Evangelio, Garcia-Amado & Clasca 2018",10.3389/fnana.2018.00027,used
+dLGN,GABAergic interneuron fraction,0.056,,fraction,GABA-immunostained series,GABA immunolabelling + optical fractionator,Evangelio et al. 2018,10.3389/fnana.2018.00027,used (lower bound of range)
+dLGN,stereological volume per hemisphere,0.25,0.02,mm3,10 hemispheres / 5 mice,Cavalieri estimator,Evangelio et al. 2018,10.3389/fnana.2018.00027,context only
+dLGN,total neurons per hemisphere (C57BL/6),19900,,neurons,,stereology; value as quoted by Evangelio et al. 2018,Seecharan et al. 2003 (secondary citation),10.3389/fnana.2018.00027,sensitivity only
+LP,total neurons per hemisphere,31054,3920.0,neurons,10 hemispheres / 5 mice,optical fractionator,Evangelio et al. 2018,10.3389/fnana.2018.00027,context only
+dLGN,neuron density (atlas scale),51770.27314580423,,neurons/mm3,,"Blue Brain Cell Atlas v2 (Nissl + ISH, model output)",Rodarie et al. 2022,10.1371/journal.pcbi.1010739,used for atlas correction factor
+dLGN,GABAergic neuron fraction (atlas),0.10439919617812148,,fraction,,Blue Brain Cell Atlas v2,Rodarie et al. 2022,10.1371/journal.pcbi.1010739,used (upper bound of range)
+dLGN,"atlas volume, bilateral",0.631796875,,mm3,,Blue Brain Cell Atlas v2 annotation,Rodarie et al. 2022,10.1371/journal.pcbi.1010739,used for atlas correction factor
+TRN,neuron density (atlas scale; all GABAergic),56161.06640625,,neurons/mm3,,Blue Brain Cell Atlas v2; TRN imposed fully inhibitory; no uncertainty reported,Rodarie et al. 2022,10.1371/journal.pcbi.1010739,used
+TRN,PV+ neuron density,16715.861328125,401.8631014797972,neurons/mm3,,Blue Brain Cell Atlas v2,Rodarie et al. 2022,10.1371/journal.pcbi.1010739,context only
+TRN,SST+ neuron density,22407.65234375,1299.561737278678,neurons/mm3,,Blue Brain Cell Atlas v2,Rodarie et al. 2022,10.1371/journal.pcbi.1010739,context only
+TRN,"atlas volume, bilateral",1.526484375,,mm3,,Blue Brain Cell Atlas v2 annotation,Rodarie et al. 2022,10.1371/journal.pcbi.1010739,sensitivity only
+TRN,"neuron density, RAT",49680,1097.0,neurons/mm3,,rat; listed in a mouse density review (Table 5),Meyer et al. 2013 via Keller et al. 2018,10.1073/pnas.1312691110; 10.3389/fnana.2018.00083,sensitivity only (not a count; other species)
+dLGN,neuron densities from older studies,"111,000-175,000",,neurons/mm3,,"various tissue processing; densities, not counts",as listed in Keller et al. 2018 (Table 5),10.3389/fnana.2018.00083,not used (volume scale not transferable)
