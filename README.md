@@ -6,7 +6,7 @@ geniculate nucleus (dLGN) core in the adult mouse, in Allen Common Coordinate Fr
 > [!warning]
 > All analysis is conducted through claude-science.
 >
-> Everything, including the generated manuscript, is not human reviewed (yet).
+> The generated manuscript is not human reviewed (yet).
 
 
 ## Main results (per hemisphere)
